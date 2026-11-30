@@ -1,0 +1,140 @@
+<svg viewBox="0 0 1500 1080" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <style>
+    .box { fill: #fff8f0; stroke: #2b1b12; stroke-width: 2; }
+    .boxAbs { fill: #fdeee0; stroke: #2b1b12; stroke-width: 2; stroke-dasharray: 2; }
+    .title { font-weight: bold; font-size: 18px; fill: #2b1b12; }
+    .titleAbs { font-weight: bold; font-style: italic; font-size: 18px; fill: #2b1b12; }
+    .member { font-size: 14px; fill: #2b1b12; }
+    .sep { stroke: #2b1b12; stroke-width: 1; fill: none; }
+    .label { font-size: 15px; fill: #6b5c53; font-style: italic; }
+    .cat { font-size: 20px; font-weight: bold; fill: #c1440e; }
+  </style>
+
+  <defs>
+    <marker id="arrowHollow" markerWidth="16" markerHeight="16" refX="14" refY="5" orient="auto">
+      <path d="M1,1 L14,5 L1,9 Z" fill="white" stroke="#2b1b12" stroke-width="1.2"/>
+    </marker>
+    <marker id="diamond" markerWidth="14" markerHeight="14" refX="12" refY="5" orient="auto">
+      <path d="M1,5 L7,1 L13,5 L7,9 Z" fill="#2b1b12"/>
+    </marker>
+  </defs>
+
+  <!-- ===================== FACTORY METHOD ===================== -->
+  <text x="40" y="35" class="cat">Factory Method (creacional) — src/patterns/creational/ProductFactory.js</text>
+
+  <!-- ProductCreator (abstract) -->
+  <rect x="40" y="60" width="230" height="90" class="boxAbs"/>
+  <text x="155" y="83" text-anchor="middle" class="titleAbs">ProductCreator</text>
+  <line x1="40" y1="92" x2="270" y2="92" class="sep"/>
+  <text x="55" y="112" class="member">+ createProduct()</text>
+  <text x="55" y="132" class="label">rol: Creator</text>
+
+  <!-- PizzaCreator -->
+  <rect x="0" y="230" width="190" height="80" class="box"/>
+  <text x="95" y="253" text-anchor="middle" class="title" font-size="16">PizzaCreator</text>
+  <line x1="0" y1="262" x2="190" y2="262" class="sep"/>
+  <text x="15" y="282" class="member">+ createProduct()</text>
+  <text x="15" y="301" class="label">ConcreteCreator</text>
+
+  <!-- BurgerCreator -->
+  <rect x="220" y="230" width="190" height="80" class="box"/>
+  <text x="315" y="253" text-anchor="middle" class="title" font-size="16">BurgerCreator</text>
+  <line x1="220" y1="262" x2="410" y2="262" class="sep"/>
+  <text x="235" y="282" class="member">+ createProduct()</text>
+  <text x="235" y="301" class="label">ConcreteCreator</text>
+
+  <!-- inheritance arrows to ProductCreator -->
+  <path d="M 95 230 L 95 180 L 155 155" class="sep" marker-end="url(#arrowHollow)"/>
+  <path d="M 315 230 L 315 180 L 175 155" class="sep" marker-end="url(#arrowHollow)"/>
+
+  <!-- ProductComponent (abstract) -->
+  <rect x="480" y="60" width="230" height="110" class="boxAbs"/>
+  <text x="595" y="83" text-anchor="middle" class="titleAbs">ProductComponent</text>
+  <line x1="480" y1="92" x2="710" y2="92" class="sep"/>
+  <text x="495" y="112" class="member">+ getPrice()</text>
+  <text x="495" y="132" class="member">+ getDescription()</text>
+  <text x="495" y="152" class="label">rol: Product (base)</text>
+
+  <!-- Product -->
+  <rect x="480" y="230" width="230" height="80" class="box"/>
+  <text x="595" y="253" text-anchor="middle" class="title" font-size="16">Product</text>
+  <line x1="480" y1="262" x2="710" y2="262" class="sep"/>
+  <text x="495" y="282" class="member">name, basePrice, image</text>
+  <text x="495" y="301" class="label">ConcreteProduct base</text>
+  <line x1="595" y1="230" x2="595" y2="170" class="sep" marker-end="url(#arrowHollow)"/>
+
+  <!-- Pizza / Burger -->
+  <rect x="480" y="350" width="100" height="60" class="box"/>
+  <text x="530" y="385" text-anchor="middle" class="title" font-size="15">Pizza</text>
+  <rect x="610" y="350" width="100" height="60" class="box"/>
+  <text x="660" y="385" text-anchor="middle" class="title" font-size="15">Burger</text>
+  <line x1="530" y1="350" x2="570" y2="310" class="sep" marker-end="url(#arrowHollow)"/>
+  <line x1="660" y1="350" x2="620" y2="310" class="sep" marker-end="url(#arrowHollow)"/>
+
+  <!-- ProductFactory helper -->
+  <rect x="780" y="60" width="260" height="90" class="box"/>
+  <text x="910" y="83" text-anchor="middle" class="title">ProductFactory</text>
+  <line x1="780" y1="92" x2="1040" y2="92" class="sep"/>
+  <text x="795" y="112" class="member" font-size="13">+ static createProduct(type)</text>
+  <text x="795" y="135" class="label" font-size="12">punto de entrada que usa App.jsx</text>
+  <path d="M 780 100 L 710 100" class="sep" stroke-dasharray="6,4" marker-end="url(#arrowHollow)"/>
+  <text x="715" y="90" class="label" font-size="12">usa »</text>
+
+  <!-- ===================== DECORATOR ===================== -->
+  <line x1="0" y1="440" x2="1500" y2="440" stroke="#d8c6b8" stroke-width="1"/>
+  <text x="40" y="480" class="cat">Decorator (estructural) — src/patterns/structural/ToppingDecorator.js</text>
+
+  <rect x="40" y="520" width="230" height="60" class="box"/>
+  <text x="155" y="552" text-anchor="middle" class="title" font-size="15">ProductComponent</text>
+  <text x="155" y="570" text-anchor="middle" class="label" font-size="12">(la misma de Factory Method)</text>
+
+  <rect x="360" y="505" width="270" height="100" class="box"/>
+  <text x="495" y="528" text-anchor="middle" class="title">ToppingDecorator</text>
+  <line x1="360" y1="538" x2="630" y2="538" class="sep"/>
+  <text x="375" y="558" class="member" font-size="13">- product, toppingName, toppingPrice</text>
+  <text x="375" y="578" class="member" font-size="13">+ getPrice() / + getDescription()</text>
+  <text x="375" y="596" class="label">rol: Decorator</text>
+
+  <line x1="360" y1="550" x2="270" y2="550" class="sep" marker-end="url(#arrowHollow)"/>
+  <!-- wraps (aggregation) -->
+  <path d="M 450 505 C 420 495 230 495 165 505" class="sep" marker-start="url(#diamond)"/>
+  <text x="300" y="497" text-anchor="middle" class="label" font-size="12">envuelve a »</text>
+
+  <!-- ===================== STRATEGY ===================== -->
+  <line x1="0" y1="640" x2="1500" y2="640" stroke="#d8c6b8" stroke-width="1"/>
+  <text x="40" y="680" class="cat">Strategy (comportamiento) — src/patterns/behavioral/PaymentStrategy.js</text>
+
+  <!-- abstract strategy on top, centered -->
+  <rect x="400" y="710" width="230" height="80" class="boxAbs"/>
+  <text x="515" y="733" text-anchor="middle" class="titleAbs">PaymentStrategy</text>
+  <line x1="400" y1="742" x2="630" y2="742" class="sep"/>
+  <text x="415" y="762" class="member">+ pay(amount)</text>
+  <text x="415" y="780" class="label">rol: Strategy</text>
+
+  <!-- concrete strategies below -->
+  <rect x="130" y="860" width="220" height="90" class="box"/>
+  <text x="240" y="883" text-anchor="middle" class="title" font-size="15">CardPaymentStrategy</text>
+  <line x1="130" y1="893" x2="350" y2="893" class="sep"/>
+  <text x="145" y="913" class="member">id = "card"</text>
+  <text x="145" y="932" class="member">+ pay(amount)</text>
+
+  <rect x="400" y="860" width="220" height="90" class="box"/>
+  <text x="510" y="883" text-anchor="middle" class="title" font-size="15">CashPaymentStrategy</text>
+  <line x1="400" y1="893" x2="620" y2="893" class="sep"/>
+  <text x="415" y="913" class="member">id = "cash"</text>
+  <text x="415" y="932" class="member">+ pay(amount)</text>
+
+  <rect x="670" y="860" width="220" height="90" class="box"/>
+  <text x="780" y="883" text-anchor="middle" class="title" font-size="15">YapePaymentStrategy</text>
+  <line x1="670" y1="893" x2="890" y2="893" class="sep"/>
+  <text x="685" y="913" class="member">id = "yape"</text>
+  <text x="685" y="932" class="member">+ pay(amount)</text>
+
+  <text x="510" y="970" text-anchor="middle" class="label">ConcreteStrategy (una clase por cada forma de pago)</text>
+
+  <path d="M 240 860 L 240 820 L 480 790" class="sep" marker-end="url(#arrowHollow)"/>
+  <path d="M 510 860 L 510 790" class="sep" marker-end="url(#arrowHollow)"/>
+  <path d="M 780 860 L 780 820 L 550 790" class="sep" marker-end="url(#arrowHollow)"/>
+
+  <text x="40" y="1040" class="label">Flecha hueca = hereda de  ·  Rombo = contiene/envuelve  ·  Línea punteada = usa/crea</text>
+</svg>
