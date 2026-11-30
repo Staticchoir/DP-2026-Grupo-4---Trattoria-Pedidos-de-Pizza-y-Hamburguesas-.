@@ -1,0 +1,15 @@
+/**
+ * Punto de entrada de estilos. Cada capa vive en su propio
+ * archivo dentro de ./styles para que el sistema visual pueda
+ * crecer sin que un solo CSS gigante se vuelva inmanejable.
+ */
+@import "./styles/variables.css";
+@import "./styles/base.css";
+@import "./styles/utilities.css";
+@import "./styles/layout.css";
+@import "./styles/landing.css";
+@import "./styles/auth.css";
+@import "./styles/wizard.css";
+@import "./styles/forms.css";
+@import "./styles/cards.css";
+@import "./styles/tracking.css";
