@@ -53,6 +53,15 @@ El diagrama de clases de los 3 patrones (con el rol de cada clase: Creator,
 ConcreteCreator, Product, Decorator, Strategy, ConcreteStrategy) está en
 [`docs/diagrama-clases.svg`](docs/diagrama-clases.svg).
 
+## Capturas del programa funcionando
+
+| | |
+|---|---|
+| ![Landing](docs/b0170bd3-505b-4a6c-97cc-3cea559a6dc9.png) Portada | ![Producto](docs/b8d3240e-88bb-4905-b285-c2c3aa77c22f.png) Elegir producto |
+| ![Toppings](docs/8f597820-237a-4910-abc3-0cafcafbb726.png) Ingredientes | ![Dirección](docs/6c702570-40a2-41d0-bec8-ec93104fdb3c.png) Dirección de entrega |
+| ![Pago](docs/8804485c-4ee2-483d-bb6d-216b19bdf9c8.png) Método de pago | ![Revisión](docs/ba23b3c9-4488-414f-be77-e9c867d9b46e.png) Revisión del pedido |
+| ![Seguimiento](docs/cf8f621a-feb7-49b2-afb1-f6d98ba0e59a.png) Seguimiento en vivo | |
+
 ## Corrección de la Entrega 1
 
 En la Entrega 1 se implementaron 6 patrones (se sumaban Builder, Facade y
