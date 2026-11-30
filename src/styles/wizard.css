@@ -1,0 +1,171 @@
+.wizard {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 48px) clamp(20px, 5vw, 56px) 64px;
+}
+
+/* ---------- Step indicator ---------- */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  margin-bottom: 36px;
+  overflow-x: auto;
+}
+
+.step-indicator-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.step-indicator-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line);
+  display: grid;
+  place-items: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--paper-card);
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.step-indicator-item.current .step-indicator-dot {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+
+.step-indicator-item.done .step-indicator-dot {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: #fff;
+}
+
+.step-indicator-label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.step-indicator-item.current .step-indicator-label {
+  color: var(--ink);
+}
+
+.step-indicator-line {
+  width: clamp(20px, 4vw, 56px);
+  height: 1px;
+  background: var(--line);
+  margin: 0 10px;
+}
+
+/* ---------- Panel + slide animation ---------- */
+.wizard-stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.wizard-panel {
+  background: var(--paper-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.slide-forward {
+  animation: slideInFromRight 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.slide-backward {
+  animation: slideInFromLeft 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.step-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .step-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.address-note {
+  background: var(--paper);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.address-note p {
+  margin-top: 8px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* ---------- Review step ---------- */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 760px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.review-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.review-desc {
+  margin-top: 6px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.review-card .total-price {
+  display: block;
+  margin-top: 4px;
+}

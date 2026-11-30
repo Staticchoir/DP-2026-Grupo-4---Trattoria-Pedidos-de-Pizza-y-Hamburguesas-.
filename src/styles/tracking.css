@@ -1,0 +1,157 @@
+.tracking-screen {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: clamp(32px, 6vw, 56px) 20px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.ticket {
+  width: 100%;
+  background: var(--noir);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: clamp(26px, 5vw, 36px);
+  box-shadow: var(--shadow-dark);
+  position: relative;
+}
+
+.ticket::before,
+.ticket::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: radial-gradient(circle, var(--paper) 5px, transparent 5.5px);
+  background-size: 20px 20px;
+  background-repeat: repeat-x;
+}
+
+.ticket::before {
+  top: -1px;
+}
+
+.ticket::after {
+  bottom: -1px;
+  transform: scaleY(-1);
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.ticket-eyebrow {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted-on-dark);
+}
+
+.ticket-id {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.ticket-desc {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.ticket-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--muted-on-dark);
+}
+
+.ticket-payment-result {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--gold);
+}
+
+.ticket-divider {
+  border-top: 1px dashed var(--noir-line);
+  margin: 22px 0;
+}
+
+.ticket-progress-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--noir-line);
+  overflow: hidden;
+}
+
+.ticket-progress-fill {
+  height: 100%;
+  background: var(--ember);
+  transition: width 0.6s ease;
+}
+
+.ticket-progress-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.ticket-step {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ticket-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--noir-line);
+}
+
+.ticket-step.done .ticket-step-dot,
+.ticket-step.current .ticket-step-dot {
+  background: var(--ember);
+}
+
+.ticket-step.current .ticket-step-dot {
+  box-shadow: 0 0 0 4px rgba(207, 31, 52, 0.25);
+}
+
+.ticket-step-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted-on-dark);
+}
+
+.ticket-step.current .ticket-step-label,
+.ticket-step.done .ticket-step-label {
+  color: #fff;
+}
+
+.ticket-step-time {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--muted-on-dark);
+}
+
+.ticket-live-copy {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.ticket-address p {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
