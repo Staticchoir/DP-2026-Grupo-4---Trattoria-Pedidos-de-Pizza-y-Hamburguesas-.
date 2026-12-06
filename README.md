@@ -37,6 +37,16 @@ npm run dev
 
 Abrir `http://localhost:5173` en el navegador.
 
+## Comparación: sin patrones vs. con patrones
+
+La carpeta [`sin-patrones/`](sin-patrones/) contiene la misma aplicación,
+pero sin ningún patrón de diseño: todo lo que un patrón resolvería está
+escrito a mano, con `if/else`. Sirve para comparar lado a lado con el
+código de la raíz del repositorio (que sí aplica Factory Method, Decorator
+y Strategy) y ver exactamente qué cambia en el código al introducir cada
+patrón. El detalle archivo por archivo está en
+[`sin-patrones/docs/CAMBIOS-PATRONES.md`](sin-patrones/docs/CAMBIOS-PATRONES.md).
+
 ## Patrones de diseño aplicados
 
 El proyecto usa 3 patrones, uno por categoría. La versión anterior (6 patrones)
@@ -80,6 +90,8 @@ src/
 ├── data/          # Catálogos, precios y datos simples
 ├── utils/         # Acceso a localStorage
 └── styles/        # Hojas de estilo
+
+sin-patrones/      # Misma app, sin patrones de diseño (comparación)
 ```
 
 ## Limitaciones conocidas
