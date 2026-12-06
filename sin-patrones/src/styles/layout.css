@@ -1,0 +1,186 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--noir);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px clamp(20px, 5vw, 56px);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ember);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.brand-tag {
+  font-size: 0.7rem;
+  color: var(--muted-on-dark);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.account-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--noir-soft);
+  border: 1px solid var(--noir-line);
+  border-radius: 999px;
+  padding: 6px 8px 6px 6px;
+}
+
+.account-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ember);
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.account-name {
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.account-logout {
+  background: none;
+  border: none;
+  color: var(--muted-on-dark);
+  font-size: 0.78rem;
+  padding: 4px 8px;
+}
+
+.account-logout:hover {
+  color: #fff;
+}
+
+.account-pill.guest {
+  border: 1px solid var(--noir-line);
+  color: #fff;
+  padding: 6px 16px 6px 6px;
+}
+
+.account-pill.guest:hover {
+  border-color: var(--muted-on-dark);
+}
+
+.account-avatar.guest {
+  background: var(--noir-line);
+  font-size: 1rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--noir);
+  color: var(--muted-on-dark);
+  margin-top: 64px;
+  padding: 56px clamp(20px, 5vw, 56px) 28px;
+}
+
+.footer-grid {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--noir-line);
+}
+
+@media (max-width: 760px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.footer-brand {
+  display: flex;
+  gap: 14px;
+  grid-column: span 1;
+}
+
+.footer-brand p {
+  color: var(--muted-on-dark);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  margin-top: 8px;
+  max-width: 32ch;
+}
+
+.footer-brand .brand-name {
+  color: #fff;
+}
+
+.footer-col h3 {
+  color: #fff;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.footer-col p {
+  font-size: 0.86rem;
+  line-height: 2;
+}
+
+.footer-bottom {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  font-size: 0.76rem;
+}

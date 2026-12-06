@@ -1,0 +1,38 @@
+:root {
+  /* --- Color: neutrals (near-black / paper) --- */
+  --noir: #101012;
+  --noir-soft: #1b1b1e;
+  --noir-line: #2c2c30;
+  --paper: #f6f5f2;
+  --paper-card: #ffffff;
+  --line: #e4e1da;
+  --ink: #16151a;
+  --muted: #706c64;
+  --muted-on-dark: #a8a5a0;
+
+  /* --- Color: accents --- */
+  --ember: #cf1f34;
+  --ember-dark: #9c1526;
+  --gold: #c79a4b;
+  --olive: #4b5a3a;
+  --success: #3f7d4f;
+
+  /* --- Radius / shadow --- */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 4px 16px -8px rgba(16, 16, 18, 0.25);
+  --shadow: 0 20px 48px -20px rgba(16, 16, 18, 0.45);
+  --shadow-dark: 0 24px 56px -18px rgba(0, 0, 0, 0.55);
+
+  /* --- Type --- */
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* --- Layout --- */
+  --content-width: 1180px;
+  --gap: 28px;
+
+  color-scheme: light;
+}

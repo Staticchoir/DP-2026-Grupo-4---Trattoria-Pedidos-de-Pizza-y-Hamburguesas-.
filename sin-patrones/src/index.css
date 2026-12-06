@@ -1,0 +1,26 @@
+/**
+ * Punto de entrada de estilos. Cada capa vive en su propio
+ * archivo dentro de ./styles para que el sistema visual pueda
+ * crecer sin que un solo CSS gigante se vuelva inmanejable:
+ *
+ *   variables  -> tokens de color, tipografía, espaciado
+ *   base       -> reset y tipografía global
+ *   utilities  -> botones, mensajes de error, headers de panel
+ *   layout     -> header y footer del sitio
+ *   landing    -> portada + carrusel
+ *   auth       -> pantalla de creación de cuenta
+ *   wizard     -> stepper, animación de slide, navegación
+ *   forms      -> inputs y selects compartidos
+ *   cards      -> tarjetas de producto, toppings, pago, preview
+ *   tracking   -> ticket de seguimiento en vivo
+ */
+@import "./styles/variables.css";
+@import "./styles/base.css";
+@import "./styles/utilities.css";
+@import "./styles/layout.css";
+@import "./styles/landing.css";
+@import "./styles/auth.css";
+@import "./styles/wizard.css";
+@import "./styles/forms.css";
+@import "./styles/cards.css";
+@import "./styles/tracking.css";
