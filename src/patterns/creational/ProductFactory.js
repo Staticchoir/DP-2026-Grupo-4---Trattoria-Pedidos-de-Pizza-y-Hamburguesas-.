@@ -1,4 +1,9 @@
 /**
+ * Único punto de entrada para crear productos. El resto de la app
+ * llama ProductFactory.createProduct(type) sin saber qué clase
+ * concreta (Pizza o Burger) se construye por dentro.
+ */
+/**
  * FACTORY METHOD (creacional)
  */
 export class ProductComponent {
