@@ -87,7 +87,7 @@ export class ProductFactory {
   static createProduct(type) {
     const creator = CREATORS[type];
     if (!creator) {
-      throw new Error(Tipo de producto no soportado: "${type}". Tipos disponibles: pizza, burger.);
+      throw new Error(`Tipo de producto no soportado: "${type}". Tipos disponibles: pizza, burger.`);
     }
     return creator.createProduct();
   }
