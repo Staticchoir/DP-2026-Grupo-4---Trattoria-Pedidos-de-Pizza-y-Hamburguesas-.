@@ -96,4 +96,7 @@ export class ProductFactory {
     }
     return creator.createProduct();
   }
+  static isSupportedType(type) {
+    return Boolean(CREATORS[type]);
+  }
 }
